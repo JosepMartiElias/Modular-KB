@@ -1,0 +1,490 @@
+[kbplacer_plugin_action.py:65]: Plugin version: 0.13
+[kbplacer_plugin_action.py:66]: Python version: '3.11.5 (main, Jan 27 2025, 07:08:36) [MSC v.1942 64 bit (AMD64)]'
+[kbplacer_plugin_action.py:67]: KiCad version: 9.0.0 with 4.2.2 msw (phoenix) wxWidgets 3.2.6
+[kbplacer_dialog.py:586]: Language: en
+[kbplacer_plugin_action.py:75]: GUI state: {"layout_path": "C:\\Users\\Usuario\\Downloads\\keyboard-layout.json", "key_distance": [19.05, 19.05], "key_info": {"annotation_format": "SW{}", "position_option": "Default", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": ""}, "enable_diode_placement": true, "route_switches_with_diodes": true, "optimize_diodes_orientation": false, "diode_info": {"annotation_format": "D{}", "position_option": "Default", "position": {"x": 5.08, "y": 3.03, "orientation": 90.0, "side": "Back"}, "template_path": ""}, "additional_elements": [{"annotation_format": "ST{}", "position_option": "Custom", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": ""}], "route_rows_and_columns": true, "template_path": "", "generate_outline": false, "outline_delta": 0.0}
+[key_placer.py:362]: Set key 1U distance: 19050000/19050000
+[key_placer.py:124]: Switches by nets: defaultdict(<class 'list'>, {frozenset({'COL4', 'ROW4'}): ['SW16'], frozenset({'COL3', 'ROW4'}): ['SW15'], frozenset({'COL2', 'ROW4'}): ['SW14'], frozenset({'COL1', 'ROW4'}): ['SW13'], frozenset({'ROW3', 'COL4'}): ['SW12'], frozenset({'COL3', 'ROW3'}): ['SW11'], frozenset({'ROW3', 'COL2'}): ['SW10'], frozenset({'COL1', 'ROW3'}): ['SW9'], frozenset({'COL4', 'ROW2'}): ['SW8'], frozenset({'COL3', 'ROW2'}): ['SW7'], frozenset({'COL2', 'ROW2'}): ['SW6'], frozenset({'COL1', 'ROW2'}): ['SW5'], frozenset({'COL4', 'ROW1'}): ['SW4'], frozenset({'COL3', 'ROW1'}): ['SW3'], frozenset({'COL2', 'ROW1'}): ['SW2'], frozenset({'COL1', 'ROW1'}): ['SW1']})
+[key_placer.py:128]: Diodes by switch: {'SW16': ['D16'], 'SW15': ['D15'], 'SW14': ['D14'], 'SW13': ['D13'], 'SW12': ['D12'], 'SW11': ['D11'], 'SW10': ['D10'], 'SW9': ['D9'], 'SW8': ['D8'], 'SW7': ['D7'], 'SW6': ['D6'], 'SW5': ['D5'], 'SW4': ['D4'], 'SW3': ['D3'], 'SW2': ['D2'], 'SW1': ['D1']}
+[kle_serial.py:897]: User layout: [[{'a': 7}, '', '', '', ''], ['', '', '', ''], ['', '', '', ''], ['', '', '', '']]
+[key_placer.py:662]: Layout offset: (28575000, 28575000)
+[board_modifier.py:85]: Setting SW1 footprint position: (38100000, 38100000)
+[board_modifier.py:85]: Setting SW2 footprint position: (57150000, 38100000)
+[board_modifier.py:85]: Setting SW3 footprint position: (76200000, 38100000)
+[board_modifier.py:85]: Setting SW4 footprint position: (95250000, 38100000)
+[board_modifier.py:85]: Setting SW5 footprint position: (38100000, 57150000)
+[board_modifier.py:85]: Setting SW6 footprint position: (57150000, 57150000)
+[board_modifier.py:85]: Setting SW7 footprint position: (76200000, 57150000)
+[board_modifier.py:85]: Setting SW8 footprint position: (95250000, 57150000)
+[board_modifier.py:85]: Setting SW9 footprint position: (38100000, 76200000)
+[board_modifier.py:85]: Setting SW10 footprint position: (57150000, 76200000)
+[board_modifier.py:85]: Setting SW11 footprint position: (76200000, 76200000)
+[board_modifier.py:85]: Setting SW12 footprint position: (95250000, 76200000)
+[board_modifier.py:85]: Setting SW13 footprint position: (38100000, 95250000)
+[board_modifier.py:85]: Setting SW14 footprint position: (57150000, 95250000)
+[board_modifier.py:85]: Setting SW15 footprint position: (76200000, 95250000)
+[board_modifier.py:85]: Setting SW16 footprint position: (95250000, 95250000)
+[key_placer.py:999]: Diode info: [ElementInfo(annotation_format='D{}', position_option=<PositionOption.DEFAULT: 'Default'>, position=ElementPosition(x=5.08, y=3.03, orientation=90.0, side=<Side.BACK: 'Back'>), template_path='')]
+[board_modifier.py:98]: Getting SW1 footprint position: (38100000, 38100000)
+[board_modifier.py:85]: Setting D1 footprint position: (43180000, 41130000)
+[board_modifier.py:98]: Getting SW2 footprint position: (57150000, 38100000)
+[board_modifier.py:85]: Setting D2 footprint position: (62230000, 41130000)
+[board_modifier.py:98]: Getting SW3 footprint position: (76200000, 38100000)
+[board_modifier.py:85]: Setting D3 footprint position: (81280000, 41130000)
+[board_modifier.py:98]: Getting SW4 footprint position: (95250000, 38100000)
+[board_modifier.py:85]: Setting D4 footprint position: (100330000, 41130000)
+[board_modifier.py:98]: Getting SW5 footprint position: (38100000, 57150000)
+[board_modifier.py:85]: Setting D5 footprint position: (43180000, 60180000)
+[board_modifier.py:98]: Getting SW6 footprint position: (57150000, 57150000)
+[board_modifier.py:85]: Setting D6 footprint position: (62230000, 60180000)
+[board_modifier.py:98]: Getting SW7 footprint position: (76200000, 57150000)
+[board_modifier.py:85]: Setting D7 footprint position: (81280000, 60180000)
+[board_modifier.py:98]: Getting SW8 footprint position: (95250000, 57150000)
+[board_modifier.py:85]: Setting D8 footprint position: (100330000, 60180000)
+[board_modifier.py:98]: Getting SW9 footprint position: (38100000, 76200000)
+[board_modifier.py:85]: Setting D9 footprint position: (43180000, 79230000)
+[board_modifier.py:98]: Getting SW10 footprint position: (57150000, 76200000)
+[board_modifier.py:85]: Setting D10 footprint position: (62230000, 79230000)
+[board_modifier.py:98]: Getting SW11 footprint position: (76200000, 76200000)
+[board_modifier.py:85]: Setting D11 footprint position: (81280000, 79230000)
+[board_modifier.py:98]: Getting SW12 footprint position: (95250000, 76200000)
+[board_modifier.py:85]: Setting D12 footprint position: (100330000, 79230000)
+[board_modifier.py:98]: Getting SW13 footprint position: (38100000, 95250000)
+[board_modifier.py:85]: Setting D13 footprint position: (43180000, 98280000)
+[board_modifier.py:98]: Getting SW14 footprint position: (57150000, 95250000)
+[board_modifier.py:85]: Setting D14 footprint position: (62230000, 98280000)
+[board_modifier.py:98]: Getting SW15 footprint position: (76200000, 95250000)
+[board_modifier.py:85]: Setting D15 footprint position: (81280000, 98280000)
+[board_modifier.py:98]: Getting SW16 footprint position: (95250000, 95250000)
+[board_modifier.py:85]: Setting D16 footprint position: (100330000, 98280000)
+[key_placer.py:775]: Placing additional elements for SW16
+[board_modifier.py:98]: Getting SW16 footprint position: (95250000, 95250000)
+[board_modifier.py:75]: Searching for optional ST16 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW15
+[board_modifier.py:98]: Getting SW15 footprint position: (76200000, 95250000)
+[board_modifier.py:75]: Searching for optional ST15 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW14
+[board_modifier.py:98]: Getting SW14 footprint position: (57150000, 95250000)
+[board_modifier.py:75]: Searching for optional ST14 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW13
+[board_modifier.py:98]: Getting SW13 footprint position: (38100000, 95250000)
+[board_modifier.py:75]: Searching for optional ST13 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW12
+[board_modifier.py:98]: Getting SW12 footprint position: (95250000, 76200000)
+[board_modifier.py:75]: Searching for optional ST12 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW11
+[board_modifier.py:98]: Getting SW11 footprint position: (76200000, 76200000)
+[board_modifier.py:75]: Searching for optional ST11 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW10
+[board_modifier.py:98]: Getting SW10 footprint position: (57150000, 76200000)
+[board_modifier.py:75]: Searching for optional ST10 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW9
+[board_modifier.py:98]: Getting SW9 footprint position: (38100000, 76200000)
+[board_modifier.py:75]: Searching for optional ST9 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW8
+[board_modifier.py:98]: Getting SW8 footprint position: (95250000, 57150000)
+[board_modifier.py:75]: Searching for optional ST8 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW7
+[board_modifier.py:98]: Getting SW7 footprint position: (76200000, 57150000)
+[board_modifier.py:75]: Searching for optional ST7 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW6
+[board_modifier.py:98]: Getting SW6 footprint position: (57150000, 57150000)
+[board_modifier.py:75]: Searching for optional ST6 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW5
+[board_modifier.py:98]: Getting SW5 footprint position: (38100000, 57150000)
+[board_modifier.py:75]: Searching for optional ST5 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW4
+[board_modifier.py:98]: Getting SW4 footprint position: (95250000, 38100000)
+[board_modifier.py:75]: Searching for optional ST4 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW3
+[board_modifier.py:98]: Getting SW3 footprint position: (76200000, 38100000)
+[board_modifier.py:75]: Searching for optional ST3 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW2
+[board_modifier.py:98]: Getting SW2 footprint position: (57150000, 38100000)
+[board_modifier.py:75]: Searching for optional ST2 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:775]: Placing additional elements for SW1
+[board_modifier.py:98]: Getting SW1 footprint position: (38100000, 38100000)
+[board_modifier.py:75]: Searching for optional ST1 footprint in C:\Users\Usuario\Documents\KiCad\9.0\projects\modularKB\modularKB.kicad_pcb
+[board_modifier.py:80]: Footprint not found
+[key_placer.py:424]: Routing SW16 with D16
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW16:2' at (97790000, 90170000) with pad 'D16:2' at (100330000, 96880000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 90170000), (97790000, 94340000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 94340000), (100330000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 90170000), (100330000, 92710000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(100330000, 92710000), (100330000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW15 with D15
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW15:2' at (78740000, 90170000) with pad 'D15:2' at (81280000, 96880000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 90170000), (78740000, 94340000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 94340000), (81280000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 90170000), (81280000, 92710000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 92710000), (81280000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW14 with D14
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW14:2' at (59690000, 90170000) with pad 'D14:2' at (62230000, 96880000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 90170000), (59690000, 94340000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 94340000), (62230000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 90170000), (62230000, 92710000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 92710000), (62230000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW13 with D13
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW13:2' at (40640000, 90170000) with pad 'D13:2' at (43180000, 96880000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 90170000), (40640000, 94340000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 94340000), (43180000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 90170000), (43180000, 92710000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 92710000), (43180000, 96880000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW12 with D12
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW12:2' at (97790000, 71120000) with pad 'D12:2' at (100330000, 77830000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 71120000), (97790000, 75290000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 75290000), (100330000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 71120000), (100330000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(100330000, 73660000), (100330000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW11 with D11
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW11:2' at (78740000, 71120000) with pad 'D11:2' at (81280000, 77830000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 71120000), (78740000, 75290000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 75290000), (81280000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 71120000), (81280000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 73660000), (81280000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW10 with D10
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW10:2' at (59690000, 71120000) with pad 'D10:2' at (62230000, 77830000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 71120000), (59690000, 75290000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 75290000), (62230000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 71120000), (62230000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 73660000), (62230000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW9 with D9
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW9:2' at (40640000, 71120000) with pad 'D9:2' at (43180000, 77830000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 71120000), (40640000, 75290000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 75290000), (43180000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 71120000), (43180000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 73660000), (43180000, 77830000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW8 with D8
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW8:2' at (97790000, 52070000) with pad 'D8:2' at (100330000, 58780000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 52070000), (97790000, 56240000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 56240000), (100330000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 52070000), (100330000, 54610000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(100330000, 54610000), (100330000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW7 with D7
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW7:2' at (78740000, 52070000) with pad 'D7:2' at (81280000, 58780000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 52070000), (78740000, 56240000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 56240000), (81280000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 52070000), (81280000, 54610000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 54610000), (81280000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW6 with D6
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW6:2' at (59690000, 52070000) with pad 'D6:2' at (62230000, 58780000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 52070000), (59690000, 56240000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 56240000), (62230000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 52070000), (62230000, 54610000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 54610000), (62230000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW5 with D5
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW5:2' at (40640000, 52070000) with pad 'D5:2' at (43180000, 58780000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 52070000), (40640000, 56240000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 56240000), (43180000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 52070000), (43180000, 54610000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 54610000), (43180000, 58780000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW4 with D4
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW4:2' at (97790000, 33020000) with pad 'D4:2' at (100330000, 39730000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 33020000), (97790000, 37190000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 37190000), (100330000, 39730000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(97790000, 33020000), (100330000, 35560000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW3 with D3
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW3:2' at (78740000, 33020000) with pad 'D3:2' at (81280000, 39730000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 33020000), (78740000, 37190000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 37190000), (81280000, 39730000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(78740000, 33020000), (81280000, 35560000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 35560000), (81280000, 39730000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW2 with D2
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW2:2' at (59690000, 33020000) with pad 'D2:2' at (62230000, 39730000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 33020000), (59690000, 37190000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 37190000), (62230000, 39730000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(59690000, 33020000), (62230000, 35560000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 35560000), (62230000, 39730000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:424]: Routing SW1 with D1
+[key_placer.py:426]: Using internal autorouter method
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW1:2' at (40640000, 33020000) with pad 'D1:2' at (43180000, 39730000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 33020000), (40640000, 37190000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 37190000), (43180000, 39730000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:455]: Adding track segment (B.Cu): [(40640000, 33020000), (43180000, 35560000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 35560000), (43180000, 39730000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[key_placer.py:820]: Routing COL1 pads
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW1:1' at (34290000, 35560000) with pad 'SW5:1' at (34290000, 54610000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(34290000, 35560000), (34290000, 54610000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW5:1' at (34290000, 54610000) with pad 'SW9:1' at (34290000, 73660000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(34290000, 54610000), (34290000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW9:1' at (34290000, 73660000) with pad 'SW13:1' at (34290000, 92710000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(34290000, 73660000), (34290000, 92710000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:820]: Routing ROW2 pads
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D5:1' at (43180000, 61580000) with pad 'D6:1' at (62230000, 61580000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 61580000), (62230000, 61580000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D6:1' at (62230000, 61580000) with pad 'D7:1' at (81280000, 61580000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 61580000), (81280000, 61580000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D7:1' at (81280000, 61580000) with pad 'D8:1' at (100330000, 61580000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 61580000), (100330000, 61580000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:820]: Routing ROW3 pads
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D9:1' at (43180000, 80630000) with pad 'D10:1' at (62230000, 80630000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 80630000), (62230000, 80630000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D10:1' at (62230000, 80630000) with pad 'D11:1' at (81280000, 80630000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 80630000), (81280000, 80630000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D11:1' at (81280000, 80630000) with pad 'D12:1' at (100330000, 80630000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 80630000), (100330000, 80630000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:820]: Routing COL4 pads
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW4:1' at (91440000, 35560000) with pad 'SW8:1' at (91440000, 54610000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(91440000, 35560000), (91440000, 54610000)]
+[board_modifier.py:465]: Could not add track segment due to detected collision
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW8:1' at (91440000, 54610000) with pad 'SW12:1' at (91440000, 73660000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(91440000, 54610000), (91440000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW12:1' at (91440000, 73660000) with pad 'SW16:1' at (91440000, 92710000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(91440000, 73660000), (91440000, 92710000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:820]: Routing ROW1 pads
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D1:1' at (43180000, 42530000) with pad 'D2:1' at (62230000, 42530000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 42530000), (62230000, 42530000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D2:1' at (62230000, 42530000) with pad 'D3:1' at (81280000, 42530000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 42530000), (81280000, 42530000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D3:1' at (81280000, 42530000) with pad 'D4:1' at (100330000, 42530000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 42530000), (100330000, 42530000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:820]: Routing COL3 pads
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW3:1' at (72390000, 35560000) with pad 'SW7:1' at (72390000, 54610000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(72390000, 35560000), (72390000, 54610000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW7:1' at (72390000, 54610000) with pad 'SW11:1' at (72390000, 73660000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(72390000, 54610000), (72390000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW11:1' at (72390000, 73660000) with pad 'SW15:1' at (72390000, 92710000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(72390000, 73660000), (72390000, 92710000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:820]: Routing COL2 pads
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW2:1' at (53340000, 35560000) with pad 'SW6:1' at (53340000, 54610000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(53340000, 35560000), (53340000, 54610000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW6:1' at (53340000, 54610000) with pad 'SW10:1' at (53340000, 73660000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(53340000, 54610000), (53340000, 73660000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at F.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'SW10:1' at (53340000, 73660000) with pad 'SW14:1' at (53340000, 92710000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (F.Cu): [(53340000, 73660000), (53340000, 92710000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:820]: Routing ROW4 pads
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D13:1' at (43180000, 99680000) with pad 'D14:1' at (62230000, 99680000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(43180000, 99680000), (62230000, 99680000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D14:1' at (62230000, 99680000) with pad 'D15:1' at (81280000, 99680000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(62230000, 99680000), (81280000, 99680000)]
+[board_modifier.py:460]: Track added
+[board_modifier.py:532]: Routing at B.Cu layer
+[board_modifier.py:549]: Netclass: Default, track width: 200000
+[board_modifier.py:611]: Routing pad 'D15:1' at (81280000, 99680000) with pad 'D16:1' at (100330000, 99680000) using coordinate system rotated by 0 degree(s)
+[board_modifier.py:455]: Adding track segment (B.Cu): [(81280000, 99680000), (100330000, 99680000)]
+[board_modifier.py:460]: Track added
+[key_placer.py:458]: Removing dangling tracks
+[key_placer.py:470]: Removing ce5b9630-3c76-4be6-827d-a58ba65709b3
+[key_placer.py:470]: Removing 016b0682-70cc-430b-8e67-1c19db38056b
+[key_placer.py:470]: Removing 03172420-225b-4c18-867e-3eb3a3d068d9
+[key_placer.py:470]: Removing 3a6a51c4-fa5d-43d0-9ee0-2c4b8006f169
+[key_placer.py:470]: Removing fe789700-beff-4e71-be9a-6ee032687919
+[key_placer.py:470]: Removing aa1228ce-7d91-440f-86d5-7cb6126bb06c
+[key_placer.py:470]: Removing f150f852-c0e1-47fe-85f7-5772fb787df6
+[key_placer.py:470]: Removing c91738dd-7ec7-4a4f-ae3a-796b700a278d
+[key_placer.py:470]: Removing a12fae15-9077-4b69-9a61-04d8da44db1d
+[key_placer.py:470]: Removing 5f1a86af-f5b4-48ec-9f0f-19432675da0a
+[key_placer.py:470]: Removing 62c06adb-7db3-4047-8715-b9daa2af7d4b
+[key_placer.py:470]: Removing a8b31359-e0fa-48a6-affb-412a82cc28fd
+[key_placer.py:470]: Removing 7b8e2358-1d59-471b-acfb-503717e83d3f
+[key_placer.py:470]: Removing e2a0f0b5-1bdf-466f-8ec2-2fb7ebb6dab5
+[key_placer.py:470]: Removing 9c4801c1-9bc8-44b7-9ab5-744b4fdd8986
+[key_placer.py:470]: Removing 2aaaa870-02b7-4279-b4e9-c879f06693f8
+[key_placer.py:470]: Removing 4b49e8af-9eff-4e68-9853-e39a0d5ebfa2
+[key_placer.py:470]: Removing 233db35c-b97a-4009-8659-e19dd30aa3ec
+[key_placer.py:470]: Removing f516fc9b-56ec-41d2-8931-616ad445ec18
+[key_placer.py:470]: Removing 48cc7a71-6b21-4bcf-8490-7001cd8d425c
+[key_placer.py:470]: Removing e496fa11-df41-4f98-9931-1f7a3c1e0595
+[key_placer.py:470]: Removing 6d9f1043-39cc-4488-9a1f-f7ae246b35a8
+[key_placer.py:470]: Removing d0ee8643-9a54-4d17-98ad-4e8c138e811c
+[key_placer.py:470]: Removing 0454d4c3-ce19-4e28-ad73-b314a14ba103
+[key_placer.py:470]: Removing 362e99f1-fbcb-4f6e-aaa9-786be2c48075
+[key_placer.py:470]: Removing e37c8d8d-1522-4104-8125-bfe8bce8816e
+[key_placer.py:470]: Removing 94606943-fd8d-4bf2-a1c1-801a7d9fec6c
+[key_placer.py:470]: Removing 7a7415b8-4f6b-41b6-be68-8c46b3a98c0e
+[key_placer.py:470]: Removing 319bfb0c-8938-4c5b-a2da-8b9b8b43f5ad
+[key_placer.py:470]: Removing 5fea02fd-f760-4551-bc96-9df9abd8f765
+[key_placer.py:470]: Removing 3700b308-897d-4a9a-a0d5-f39e348d5c2c
+[key_placer.py:458]: Removing dangling tracks
