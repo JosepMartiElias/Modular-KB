@@ -1,4 +1,4 @@
-1138026919758634
+1141563687619175
 Connector_PinHeader_2.54mm
 PinHeader_1x01_P2.54mm_Horizontal
 Through hole angled pin header, 1x01, 2.54mm pitch, 6mm pin length, single row
@@ -2533,6 +2533,20 @@ Diode SMPA (DO-221BC)
 0
 2
 2
+FootprintsWithoutSilkScreen
+D_1206_3216Metric_NoSS
+Diode SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator
+diode
+0
+2
+2
+FootprintsWithoutSilkScreen
+PinHeader_1x04_P2.54mm_Vertical_NoSS
+Through hole straight pin header, 1x04, 2.54mm pitch, single row
+Through hole pin header THT 1x04 2.54mm single row
+0
+4
+4
 MountingHole
 MountingHole_2.1mm
 Mounting Hole 2.1mm, no annular
